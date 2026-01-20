@@ -1,0 +1,15 @@
+{
+  "sidebar": {
+    "menu1": {
+      "title": "ダッシュボード",
+      "subMenu":{
+        "subMenu1":"サンプル",
+        "subMenu2":"サンプル",
+        "subMenu3":"サンプル",
+        "subMenu4":"サンプル",
+        "subMenu5":"サンプル"
+      }
+    }
+  }
+}
+

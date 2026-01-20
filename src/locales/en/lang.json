@@ -1,0 +1,14 @@
+{
+  "sidebar": {
+    "menu1": {
+      "title": "Dashboard",
+      "subMenu":{
+        "subMenu1":"eCommerce",
+        "subMenu2":"Analytics",
+        "subMenu3":"Marketing",
+        "subMenu4":"CRM",
+        "subMenu5":"Stocks"
+      }
+    }
+  }
+}
